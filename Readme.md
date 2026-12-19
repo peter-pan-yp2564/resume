@@ -1,6 +1,6 @@
 # Peter Pan
 
-![My photo](WechatIMG235.jpeg)
+![My photo](photo.jpeg)
 
 ## Education
 
